@@ -1,0 +1,36 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.gradle.userdev' version '7.0.192'
+}
+
+group = 'fr.citizen'
+version = '1.0.0'
+
+base {
+    archivesName = 'citizenannonce'
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'net.neoforged:neoforge:21.1.215'
+}
+
+jar {
+    manifest {
+        attributes([
+            'Specification-Title': 'CitizenAnnonce',
+            'Specification-Vendor': 'Citizen',
+            'Specification-Version': '1',
+            'Implementation-Title': project.name,
+            'Implementation-Version': project.version,
+            'Implementation-Vendor': 'Citizen'
+        ])
+    }
+}
