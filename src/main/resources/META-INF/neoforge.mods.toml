@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="citizenannonce"
+version="1.0.0"
+displayName="Citizen Annonce"
+authors="Citizen"
+description='''Annonces serveur façon FiveM : /annonce affiche un grand titre, un bandeau et un message encadré chez tous les joueurs (PC et console).'''
+
+[[dependencies.citizenannonce]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.215,22)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.citizenannonce]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="SERVER"
